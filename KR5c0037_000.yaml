@@ -1,0 +1,26 @@
+canonical_identifier: bkk:krp/KR5c0037/krp/v1/juan/0
+seq: 0
+front:
+  text: 二經同卷女四
+  hash: sha256:bf4a9f974a9d83685ef04520efa76ab16f740bec1ccbe1418071b5b7dbe432c0
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR5c0037_HFL_000-001a, image: hfl/0343/0343-112.png}
+body:
+  text: 太上日月混元經太上洞神五星諸宿曰月混常經太上日月混元經乾坤坎離剛柔配合四者相包謂之槖籥二四三五一天地之精二八之數相應天符㑹于鼎中鼎為天地為神室乾坤為明堂藥物為日月為夫妻故為君臣隂陽節候其火隨爻之動漸契於四時合於隂陽五行相剋更為父母春秋既分刑德並㑹是以黃鍾建子陽左至巳㽔賔建午隂右至亥從一至九數終即復更始也炎火既張嬰兒聲悲升降奔突屢欲朔飛兢兢惕愓戒慎不虧謹於動靜若天君驕臣佞賞罰不中璇璣失度寒暑不時災害自生若君聖臣正天地清寧曰月炳煥道氣隆昌王化太平寒暑順律斗樞應莭五行八卦庶事修明銖兩既克巳諧剛柔調節候矣無失時矣玄輝五色變化無常霏霏微微形奪皎雪疑霜狎獵魚鱗關干鍾乳結華巉嚴玲瓏銅柱隂陽得配恬淡相處雲則從龍風則從虎影之隨形響之應聲水性潤下火氣炎上天地坎離自然之狀魂定𩲸凝氣貫秋霜昏昏混沌南北不分排隂立陽從一至九先白後黃赤黑衷裹色變更紫光華赫然九轉純陽五方氣足歸彼厚土而成還丹流形金石致火一年志士服食金砂九還須臾變化風馳霧散百骸九竅四肢五臟搜索隂氣乃立正陽如氷之解而歸太玄昧者何知遇則不迷若宿藴機性則自契真理志節堅貞或當曉悟性蒙意拙懷疑不信蓋積殃深厚厚終不聞昭昭之義不可欺誣學者悟之賾豫志焉太上日月混元經終
+  hash: sha256:23349e94d7d64193304a7f2faa4ee0092528eafd33926dd265da0208aea07e8a
+metadata:
+  title: 太上日月混元經
+  edition:
+    short: krp
+  base_edition: HFL
+  date: '2015-08-29 00:16:59.975580'
+  source:
+    repository: kanripo
+    path: KR5c0037/KR5c0037_000.txt
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+hash: sha256:6ea9f73c2d233ac6843146c4bc4ce2c5a76aa11cf55b7f99c73dfef8448df0d2
